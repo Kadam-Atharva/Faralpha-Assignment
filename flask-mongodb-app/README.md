@@ -31,7 +31,7 @@ flask-mongodb-app/
 - **Docker Desktop** (running on Windows)
 - **Minikube** (`v1.37+`)
 - **kubectl**
-- **Docker Hub account** (used here: `atharva4245`)
+- **Docker Hub account** (used here: `atharva`)
 
 *(Note on local Python setup: A virtual environment was used (`venv`), which allows separating project-specific packages from the global installation of Python. It avoids version problems between different projects and ensures that the `requirements.txt` file is reproducible.)*
 
@@ -45,17 +45,17 @@ From inside `flask-mongodb-app`:
 
 ```powershell
 # Build the image
-docker build -t atharva4245/flask-mongodb-app:v1 .
+docker build -t atharva/flask-mongodb-app:v1 .
 
 # Log in to Docker Hub and push the image
-docker login -u atharva4245
-docker push atharva4245/flask-mongodb-app:v1
+docker login -u atharva
+docker push atharva/flask-mongodb-app:v1
 ```
 
 If you want Minikube to use the local image directly without pulling from Docker Hub:
 
 ```powershell
-minikube image load atharva4245/flask-mongodb-app:v1
+minikube image load atharva/flask-mongodb-app:v1
 ```
 
 ---
