@@ -147,7 +147,7 @@ curl.exe -X POST -H "Content-Type: application/json" -d '{\"sampleKey\":\"sample
 curl.exe http://127.0.0.1:<port>/data
 ```
 
-![API Endpoints Test](images_p/Screenshot%202026-12-08%20121015.png)
+![API Endpoints Test](flask-mongodb-app/images_p/Screenshot%202026-12-08%20121015.png)
 
 ### Testing MongoDB Persistence
 
@@ -159,7 +159,7 @@ kubectl get pods -w
 curl.exe http://127.0.0.1:<port>/data
 ```
 
-![MongoDB Persistence Test](images_p/Screenshot%202026-12-08%20114549.png)
+![MongoDB Persistence Test](flask-mongodb-app/images_p/Screenshot%202026-12-08%20114549.png)
 
 ### Testing HPA Autoscaling
 
@@ -176,7 +176,7 @@ kubectl get hpa -w
 kubectl get pods -w
 ```
 
-![HPA Autoscaling Test](images_p/Screenshot%202026-12-08%20114455.png)
+![HPA Autoscaling Test](flask-mongodb-app/images_p/Screenshot%202026-12-08%20114455.png)
 
 ### Issues Encountered
 
@@ -184,6 +184,6 @@ kubectl get pods -w
 - PowerShell environment variables: Using `set FLASK_APP=app.py` does not set environment variables in PowerShell (`$env:FLASK_APP="app.py"` is needed), and adding `load_dotenv()` in `app.py` makes `.env` load reliably.
 - Minikube startup and registry access: Running `kubectl apply` before `minikube start` finished gave connection refused on `127.0.0.1`. Also Minikube logged a warning reaching `registry.k8s.io` from inside the container, so `minikube image load` was useful to load locally built/pulled images directly.
 
-![Docker Hub](images_p/Screenshot%202026-12-08%20114634.png)
+![Docker Hub](flask-mongodb-app/images_p/Screenshot%202026-12-08%20114634.png)
 
-![Deployment image](images_p/Screenshot%202026-12-08%20114415.png)
+![Deployment image](flask-mongodb-app/images_p/Screenshot%202026-12-08%20114415.png)
